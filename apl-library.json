@@ -3,7 +3,7 @@
  "package": "aristaproto",
  "version": "1.0.0",
  "title": "مكتبة aristaproto للغة APL",
- "description": "مكتبة aristaproto للغة APL. كلمات عربية للغة APL تلف حزمة aristaproto.",
+ "description": "توليد روابط Protobuf وgRPC بأسماء عربية: تحليل الحقول وأنواعها.",
  "entry": "aristaproto_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
